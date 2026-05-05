@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundial 2026 - Grupo A | Equipo de 6</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* ESTILOS INSPIRADOS EN CANVA */
+        :root {
+            --dorado: #C5A059;
+            --verde-obscuro: #0a2e1f;
+            --verde-brillante: #1e7a4d;
+            --negro-fondo: #0d0d0d;
+            --blanco-suave: #f0f0f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--negro-fondo);
+            color: var(--blanco-suave);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* HEADER / HERO SECTION */
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), 
+                        url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 4px solid var(--dorado);
+        }
+
+        header h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 4rem;
+            color: var(--dorado);
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .equipo-badge {
+            background: var(--dorado);
+            color: black;
+            padding: 10px 25px;
+            font-weight: bold;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+        }
+
+        /* NAVEGACIÓN */
+        nav {
+            background: rgba(10, 46, 31, 0.95);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            border-bottom: 1px solid var(--dorado);
+        }
+
+        nav a {
+            color: var(--dorado);
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+            text-shadow: 0 0 10px var(--dorado);
+        }
+
+        /* SECCIONES */
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2.5rem;
+            text-align: center;
+            color: var(--dorado);
+            margin-bottom: 50px;
+            text-transform: uppercase;
+        }
+
+        /* GRID DE EQUIPOS */
+        .grid-equipos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card-mundial {
+            background: linear-gradient(145deg, #1a1a1a, #0a0a0a);
+            border: 1px solid #333;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.4s;
+            position: relative;
+        }
+
+        .card-mundial:hover {
+            border-color: var(--dorado);
+            transform: scale(1.03);
+            box-shadow: 0 0 30px rgba(197, 160, 89, 0.2);
+        }
+
+        .img-container {
+            width: 100%;
+            height: 200px;
+            background-color: #222;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .info-content {
+            padding: 25px;
+        }
+
+        .info-content h3 {
+            color: var(--dorado);
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .jugadores-lista {
+            list-style: none;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        .jugadores-lista li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .jugadores-lista li::before {
+            content: "★";
+            color: var(--dorado);
+            position: absolute;
+            left: 0;
+        }
+
+        .btn-link {
+            display: block;
+            text-align: center;
+            background: transparent;
+            border: 1px solid var(--dorado);
+            color: var(--dorado);
+            padding: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        .btn-link:hover {
+            background: var(--dorado);
+            color: black;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #050505;
+            padding: 50px 20px;
+            text-align: center;
+            border-top: 1px solid #222;
+        }
+
+        footer p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .mexico-special {
+            box-shadow: inset 0 0 10px var(--verde-brillante);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MUNDIAL 2026</h1>
+        <p>Vive la emoción del torneo más grande del mundo en Norteamérica.</p>
+        <div class="equipo-badge">Equipo de 6 - Datastorm</div>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#grupo-a">Grupo A</a>
+        <a href="#sedes">Estadios</a>
+    </nav>
+
+    <section id="grupo-a">
+        <h2>Equipos del Grupo A</h2>
+        <div class="grid-equipos">
+            
+            <article class="card-mundial mexico-special">
+                <div class="img-container">
+                    <img src="https://flagcdn.com/w640/mx.png" alt="México">
+                </div>
+                <div class="info-content">
+                    <h3>MÉXICO</h3>
+                    <ul class="jugadores-lista">
+                        <li>Santiago Giménez (Delantero)</li>
+                        <li>Edson Álvarez (Mediocampista)</li>
+                        <li>Guillermo Ochoa (Portero)</li>
+                    </ul>
+                    <a href="https://miseleccion.mx/" class="btn-link" target="_blank">Sitio Selección</a>
+                    <a href="https://www.estadioazteca.com.mx/" class="btn-link" target="_blank">Ver Estadio Azteca</a>
+                </div>
+            </article>
+
+            <article class="card-mundial">
+                <div class="img-container">
+                    <img src="https://flagcdn.com/w640/us.png" alt="USA">
+                </div>
+                <div class="info-content">
+                    <h3>ESTADOS UNIDOS</h3>
+                    <ul class="jugadores-lista">
+                        <li>Christian Pulisic (Extremo)</li>
+                        <li>Weston McKennie (Medio)</li>
+                        <li>Gio Reyna (Volante)</li>
+                    </ul>
+                    <a href="https://www.ussoccer.com/" class="btn-link" target="_blank">Sitio Selección</a>
+                    <a href="https://www.sofistadium.com/" class="btn-link" target="_blank">Ver SoFi Stadium</a>
+                </div>
+            </article>
+
+            <article class="card-mundial">
+                <div class="img-container">
+                    <img src="https://flagcdn.com/w640/ca.png" alt="Canadá">
+                </div>
+                <div class="info-content">
+                    <h3>CANADÁ</h3>
+                    <ul class="jugadores-lista">
+                        <li>Alphonso Davies (Lateral)</li>
+                        <li>Jonathan David (Delantero)</li>
+                        <li>Cyle Larin (Atacante)</li>
+                    </ul>
+                    <a href="https://canadasoccer.com/" class="btn-link" target="_blank">Sitio Selección</a>
+                    <a href="https://www.bmofield.com/" class="btn-link" target="_blank">Ver BMO Field</a>
+                </div>
+            </article>
+
+            <article class="card-mundial">
+                <div class="img-container">
+                    <img src="https://flagcdn.com/w640/za.png" alt="Sudáfrica">
+                </div>
+                <div class="info-content">
+                    <h3>SUDÁFRICA</h3>
+                    <ul class="jugadores-lista">
+                        <li>Percy Tau (Extremo)</li>
+                        <li>Ronwen Williams (Portero)</li>
+                        <li>Teboho Mokoena (Medio)</li>
+                    </ul>
+                    <a href="https://www.safa.net/" class="btn-link" target="_blank">Sitio Selección</a>
+                    <a href="https://www.estadioakron.mx/" class="btn-link" target="_blank">Ver Estadio Akron</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <footer>
+        <h2 style="font-size: 1.2rem;">PROYECTO MUNDIAL 2026</h2>
+        <p>Diseñado para fines educativos por el Equipo de Datastorm.</p>
+        <p>Coded with Passion for Football &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
